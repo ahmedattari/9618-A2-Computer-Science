@@ -33,14 +33,17 @@ def binary_search(data, target):
             high = mid - 1           # target is in the lower half
     return -1                        # not found
 
+def main():
+    numbers = [2, 4, 7, 8, 15, 16, 23]   # must be sorted
+    print("Array: ",numbers)
+    target = int(input("Enter the target value to search from array: "))
+    result = binary_search(numbers, target)
+    
+    if result != -1:
+        print(target,"found at index: ",result)
+    else:
+        print(target,"not found in the array.")
 
 if __name__ == "__main__":
-    numbers = [2, 4, 7, 8, 15, 16, 23]   # must be sorted
-
-    result = binary_search(numbers, 23)
-    print(f"Found 23 at index {result}" if result != -1
-          else "23 was not found in the list")
-
-    result = binary_search(numbers, 19)
-    print(f"Found 19 at index {result}" if result != -1
-          else "19 was not found in the list")
+    main()
+    
